@@ -15,12 +15,12 @@ Repo:# 👋 Olá, eu sou Lucas Menezes
 ## 💻 Tecnologias
 - Git / GitHub
 - Lógica de Programação
-- HTML, CSS, JavaScript (se usar)
+- HTML, CSS, JavaScript, PHP
 - Redes: TCP/IP, DNS, DHCP, VLAN, troubleshooting
 
 ## 📌 Objetivo
 Atuar na área de **QA**, garantindo qualidade, estabilidade e melhoria contínua dos sistemas.
 
 📫 Contato:
-- LinkedIn: (seu link)
+- LinkedIn: (www.linkedin.com/in/luskadev)
 
